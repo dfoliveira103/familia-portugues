@@ -1,0 +1,10 @@
+{
+  "id": "u01",
+  "order": 1,
+  "title": { "pt": "Me apresentando à família", "en": "Meeting the family" },
+  "description": { "en": "Say hi, tell them who you are and win over {sogra} from the very first \"muito prazer\"." },
+  "image": "illo:wave",
+  "color": "#16a34a",
+  "lessons": ["u01-l1", "u01-l2", "u01-l3"],
+  "achievement": "unit-u01"
+}

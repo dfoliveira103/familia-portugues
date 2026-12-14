@@ -1,0 +1,14 @@
+{
+  "id": "u03",
+  "order": 3,
+  "title": {
+    "pt": "Cumprimentos e carinho",
+    "en": "Greetings and affection"
+  },
+  "description": {
+    "en": "Kisses, hugs, \"saudade\" and all the nicknames."
+  },
+  "image": "illo:hug",
+  "color": "#ec4899",
+  "lessons": []
+}

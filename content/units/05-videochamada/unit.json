@@ -1,0 +1,14 @@
+{
+  "id": "u05",
+  "order": 5,
+  "title": {
+    "pt": "Videochamada com a família",
+    "en": "Family video call"
+  },
+  "description": {
+    "en": "\"Tá me ouvindo?\" Video calls with the grandparents."
+  },
+  "image": "illo:videocall",
+  "color": "#8b5cf6",
+  "lessons": []
+}

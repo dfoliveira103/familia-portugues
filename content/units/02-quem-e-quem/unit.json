@@ -1,0 +1,14 @@
+{
+  "id": "u02",
+  "order": 2,
+  "title": {
+    "pt": "Quem é quem",
+    "en": "Who's who"
+  },
+  "description": {
+    "en": "Sogra, cunhado, afilhado: map out {parceiro_nome}'s whole family."
+  },
+  "image": "illo:family",
+  "color": "#0ea5e9",
+  "lessons": []
+}

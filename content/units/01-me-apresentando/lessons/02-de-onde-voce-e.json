@@ -1,0 +1,167 @@
+{
+  "id": "u01-l2",
+  "unitId": "u01",
+  "title": { "pt": "De onde você é?", "en": "Where are you from?" },
+  "goal": { "en": "Say where you're from, where you live and that you speak \"um pouquinho\" of Portuguese." },
+  "minutes": 5,
+  "xp": 10,
+  "vocab": [
+    { "id": "de-onde", "pt": "de onde você é?", "tr": { "en": "where are you from?" } },
+    { "id": "sou-de", "pt": "eu sou de...", "tr": { "en": "I'm from..." }, "image": "illo:globe" },
+    { "id": "moro-em", "pt": "eu moro em...", "tr": { "en": "I live in..." }, "image": "illo:house" },
+    { "id": "falo", "pt": "eu falo", "tr": { "en": "I speak" } },
+    { "id": "pouquinho", "pt": "um pouquinho", "tr": { "en": "a little bit" } },
+    { "id": "devagar", "pt": "devagar", "tr": { "en": "slowly" } },
+    { "id": "por-favor", "pt": "por favor", "tr": { "en": "please" } },
+    { "id": "familia", "pt": "família", "tr": { "en": "family" }, "image": "illo:family" }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "match",
+      "vocab": ["familia"],
+      "pairs": [
+        { "pt": "casa", "image": "illo:house", "tr": { "en": "house / home" } },
+        { "pt": "avião", "image": "illo:plane", "tr": { "en": "plane" } },
+        { "pt": "mundo", "image": "illo:globe", "tr": { "en": "world" } },
+        { "pt": "família", "image": "illo:family", "tr": { "en": "family" } },
+        { "pt": "celular", "image": "illo:phone", "tr": { "en": "cell phone" } }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "vocab": ["de-onde"],
+      "pt": "De onde você é?",
+      "question": { "en": "What is {cunhado} asking?" },
+      "choices": [
+        { "tr": { "en": "Where are you from?" }, "correct": true },
+        { "tr": { "en": "Where do you live?" }, "feedback": { "en": "Close! That would be \"Onde você mora?\"." } },
+        { "tr": { "en": "How are you?" }, "feedback": { "en": "That's \"Tudo bem?\"." } }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "build_sentence",
+      "vocab": ["sou-de"],
+      "translation": { "en": "I'm from {pais_aluno}." },
+      "answer": "Eu sou {pais_aluno.de}.",
+      "distractors": ["moro", "em"]
+    },
+    {
+      "id": "e4",
+      "type": "fill_blank",
+      "vocab": ["moro-em"],
+      "sentence": "Eu moro ___ {cidade_aluno}.",
+      "translation": { "en": "I live in {cidade_aluno}." },
+      "choices": [
+        { "pt": "em", "correct": true },
+        { "pt": "de", "feedback": { "en": "\"De\" is \"from\". To live IN a city: \"moro em\"." } },
+        { "pt": "sou", "feedback": { "en": "\"Sou\" means \"I am\"." } }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "listen_choose",
+      "vocab": ["falo", "pouquinho"],
+      "audio": "Eu falo {aluno_idioma_nativo} e um pouquinho de português.",
+      "choices": [
+        { "tr": { "en": "I speak {aluno_idioma_nativo} and a little Portuguese." }, "correct": true },
+        { "tr": { "en": "I live in {pais_aluno} with my family." } },
+        { "tr": { "en": "I don't speak Portuguese." } }
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "culture_note",
+      "title": { "en": "\"Mais devagar, por favor!\"" },
+      "body": { "en": "Family conversations in Brazil are fast, loud and overlapping: that's affection, not chaos. It's totally fine to ask \"Mais devagar, por favor?\" (slower, please?). Families love it when you try, and you'll hear a lot of diminutives like \"um pouquinho\" (a little bit) and \"cafezinho\"." },
+      "image": "illo:family",
+      "pt": "Mais devagar, por favor!"
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "vocab": ["devagar", "por-favor"],
+      "question": { "en": "{sogra} is talking very fast. How do you ask her to slow down?" },
+      "choices": [
+        { "pt": "Mais devagar, por favor!", "correct": true },
+        { "pt": "Mais rápido, por favor!", "feedback": { "en": "\"Rápido\" means fast. That would make it worse!" } },
+        { "pt": "Tudo bem, tchau!", "feedback": { "en": "That ends the conversation." } }
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "dialogue",
+      "with": "cunhado",
+      "vocab": ["de-onde", "sou-de", "moro-em", "pouquinho"],
+      "scene": { "en": "Barbecue at the family's house. {cunhado} comes over to chat." },
+      "lines": [
+        { "from": "them", "pt": "E aí, {aluno_nome}! De onde você é?", "tr": { "en": "Hey, {aluno_nome}! Where are you from?" } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "Eu sou {pais_aluno.de}.", "correct": true },
+            { "pt": "Eu moro devagar.", "feedback": { "en": "\"I live slowly\"... poetic, but not an answer!" } }
+          ]
+        },
+        { "from": "them", "pt": "Que legal! E vocês moram onde?", "tr": { "en": "Cool! And where do you two live?" } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "A gente mora {cidade_aluno.em}.", "correct": true },
+            { "pt": "Eu sou {cidade_aluno}.", "feedback": { "en": "That says you ARE the city! Use \"moro em\"." } }
+          ]
+        },
+        { "from": "them", "pt": "Você fala português muito bem!", "tr": { "en": "You speak Portuguese really well!" } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "{aluno:Obrigado|Obrigada|Valeu}! Só um pouquinho.", "correct": true },
+            { "pt": "De nada!", "feedback": { "en": "\"De nada\" is \"you're welcome\". Thank him instead!" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "whatsapp",
+      "chat": "Família 💚💛",
+      "group": true,
+      "vocab": ["falo"],
+      "messages": [
+        { "from": "tia", "pt": "Gente, que alegria ter {aluno_nome} na família! 🥰", "time": "10:15" },
+        { "from": "tia", "pt": "{aluno_nome}, você fala espanhol? 😅", "time": "10:16" },
+        { "from": "parceiro", "pt": "Kkkk tia, {aluno_nome} fala {aluno_idioma_nativo}!", "time": "10:18" }
+      ],
+      "task": {
+        "kind": "read",
+        "question": { "en": "What does {tia} want to know?" },
+        "choices": [
+          { "tr": { "en": "If you speak Spanish" }, "correct": true },
+          { "tr": { "en": "Where you live" } },
+          { "tr": { "en": "If you're coming to lunch" } }
+        ]
+      }
+    },
+    {
+      "id": "e10",
+      "type": "build_sentence",
+      "vocab": ["falo", "pouquinho"],
+      "translation": { "en": "I speak a little bit of Portuguese." },
+      "answer": "Eu falo um pouquinho de português.",
+      "distractors": ["muito", "sou"]
+    },
+    {
+      "id": "e11",
+      "type": "listen_choose",
+      "vocab": ["devagar", "por-favor"],
+      "audio": "{sogra}, mais devagar, por favor.",
+      "choices": [
+        { "pt": "{sogra}, mais devagar, por favor.", "correct": true },
+        { "pt": "{sogra}, mais um pouquinho, por favor." },
+        { "pt": "{sogra}, bom dia, tudo bem?" }
+      ]
+    }
+  ]
+}
