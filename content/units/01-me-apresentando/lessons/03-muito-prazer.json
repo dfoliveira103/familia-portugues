@@ -1,0 +1,157 @@
+{
+  "id": "u01-l3",
+  "unitId": "u01",
+  "title": { "pt": "Muito prazer!", "en": "Nice to meet you!" },
+  "goal": { "en": "Meet {parceiro_nome}'s parents in person: \"muito prazer\", thank-yous and a little \"frio na barriga\"." },
+  "minutes": 5,
+  "xp": 15,
+  "vocab": [
+    { "id": "sogra", "pt": "sogra", "tr": { "en": "mother-in-law" }, "image": "illo:person-grandma" },
+    { "id": "sogro", "pt": "sogro", "tr": { "en": "father-in-law" }, "image": "illo:person-grandpa" },
+    { "id": "prazer", "pt": "muito prazer", "tr": { "en": "nice to meet you" } },
+    { "id": "obrigado", "pt": "obrigado / obrigada", "tr": { "en": "thank you" } },
+    { "id": "de-nada", "pt": "de nada", "tr": { "en": "you're welcome" } },
+    { "id": "nervoso", "pt": "nervoso / nervosa", "tr": { "en": "nervous" } },
+    { "id": "casa-sua", "pt": "a casa é sua", "tr": { "en": "make yourself at home" }, "image": "illo:house" },
+    { "id": "prazer-meu", "pt": "o prazer foi meu", "tr": { "en": "the pleasure was mine" } }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "match",
+      "vocab": ["sogra", "sogro"],
+      "pairs": [
+        { "pt": "sogra", "image": "illo:person-grandma", "tr": { "en": "mother-in-law" } },
+        { "pt": "sogro", "image": "illo:person-grandpa", "tr": { "en": "father-in-law" } },
+        { "pt": "cunhado", "image": "illo:person-man", "tr": { "en": "brother-in-law" } },
+        { "pt": "cunhada", "image": "illo:person-woman", "tr": { "en": "sister-in-law" } },
+        { "pt": "sobrinha", "image": "illo:person-girl", "tr": { "en": "niece" } }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "multiple_choice",
+      "vocab": ["prazer"],
+      "pt": "Muito prazer!",
+      "question": { "en": "What does it mean?" },
+      "choices": [
+        { "tr": { "en": "Nice to meet you!" }, "correct": true },
+        { "tr": { "en": "Thank you very much!" }, "feedback": { "en": "That's \"muito obrigado/obrigada\"." } },
+        { "tr": { "en": "Very good!" }, "feedback": { "en": "That's \"muito bom\"." } }
+      ]
+    },
+    {
+      "id": "e3",
+      "type": "culture_note",
+      "title": { "en": "Obrigado or obrigada?" },
+      "body": { "en": "\"Obrigado\" literally means \"obliged\", so it agrees with whoever is speaking: men say \"obrigado\", women say \"obrigada\". Prefer not to pick? \"Valeu!\" (thanks!) and \"Agradeço!\" (I appreciate it) work for everyone. Also expect a kiss on the cheek when you meet the family: one in São Paulo, two in Rio, and lots of hugs everywhere." },
+      "image": "illo:kiss",
+      "pt": "{aluno:Muito obrigado!|Muito obrigada!|Valeu!}"
+    },
+    {
+      "id": "e4",
+      "type": "multiple_choice",
+      "vocab": ["obrigado"],
+      "question": { "en": "{sogra} hands you a coffee. Which \"thank you\" fits you?" },
+      "image": "illo:coffee",
+      "choices": [
+        { "pt": "{aluno:Obrigado!|Obrigada!|Valeu!}", "correct": true },
+        { "pt": "{aluno:Obrigada!|Obrigado!|De nada!}", "feedback": { "en": "{aluno:Men say \"obrigado\".|Women say \"obrigada\".|\"De nada\" means \"you're welcome\".}" } },
+        { "pt": "Muito prazer!", "feedback": { "en": "You've already met! Now it's time to say thanks." } }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "listen_choose",
+      "vocab": ["casa-sua"],
+      "audio": "{aluno:Seja bem-vindo|Seja bem-vinda|Que bom ter você aqui}, {aluno_nome}! A casa é sua.",
+      "choices": [
+        { "tr": { "en": "Welcome, {aluno_nome}! Make yourself at home." }, "correct": true },
+        { "tr": { "en": "Goodbye, {aluno_nome}! See you at home." } },
+        { "tr": { "en": "{aluno_nome}, is this your house?" } }
+      ]
+    },
+    {
+      "id": "e6",
+      "type": "build_sentence",
+      "vocab": ["prazer"],
+      "translation": { "en": "Nice to meet you, {sogra}!" },
+      "answer": "Muito prazer, {sogra}!",
+      "distractors": ["obrigado", "tchau"]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "vocab": ["nervoso"],
+      "question": { "en": "Whisper to {parceiro_nome}: \"I'm nervous!\"" },
+      "choices": [
+        { "pt": "Estou {aluno:nervoso|nervosa|com frio na barriga}!", "correct": true },
+        { "pt": "Estou com fome!", "feedback": { "en": "That's \"I'm hungry\". Useful later at lunch!" } },
+        { "pt": "Estou {aluno:cansado|cansada|com sono}!", "feedback": { "en": "That's \"I'm tired\"." } }
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "dialogue",
+      "with": "sogra",
+      "vocab": ["prazer", "obrigado", "casa-sua"],
+      "scene": { "en": "You arrive at the family's house in {cidade_familia}. {sogra} opens the door." },
+      "lines": [
+        { "from": "them", "pt": "{aluno_nome}! Que alegria conhecer você!", "tr": { "en": "{aluno_nome}! What a joy to meet you!" } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "Muito prazer, {sogra}!", "correct": true },
+            { "pt": "De nada, {sogra}!", "feedback": { "en": "\"De nada\" = you're welcome. Try \"muito prazer\"." } }
+          ]
+        },
+        { "from": "them", "pt": "Entra, entra! A casa é sua.", "tr": { "en": "Come in, come in! Make yourself at home." } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "{aluno:Obrigado|Obrigada|Valeu}! Que casa linda!", "correct": true },
+            { "pt": "Tchau, boa noite!", "feedback": { "en": "You just arrived!" } }
+          ]
+        },
+        { "from": "them", "pt": "Tá com fome? Tem café e pão de queijo!", "tr": { "en": "Hungry? There's coffee and cheese bread!" } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "Sim, por favor! Eu adoro pão de queijo.", "correct": true },
+            { "pt": "Eu sou {pais_aluno.de}.", "feedback": { "en": "True, but she asked if you're hungry!" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "whatsapp",
+      "chat": "{sogra}",
+      "vocab": ["prazer-meu"],
+      "messages": [
+        { "from": "sogra", "pt": "{aluno_nome}, foi um prazer conhecer você! ❤️", "time": "22:40" },
+        { "from": "sogra", "pt": "Volta sempre! Beijo grande!", "time": "22:41", "voice": true }
+      ],
+      "task": {
+        "kind": "reply",
+        "choices": [
+          { "pt": "O prazer foi meu, {sogra}! Beijos! 😘", "correct": true },
+          { "pt": "De nada, {sogra}.", "feedback": { "en": "She's not thanking you, she's saying it was a pleasure." } },
+          { "pt": "Muito prazer!", "feedback": { "en": "That's for when you first meet someone." } }
+        ]
+      }
+    },
+    {
+      "id": "e10",
+      "type": "fill_blank",
+      "vocab": ["prazer-meu"],
+      "sentence": "O prazer foi ___!",
+      "translation": { "en": "The pleasure was mine!" },
+      "choices": [
+        { "pt": "meu", "correct": true },
+        { "pt": "você", "feedback": { "en": "\"Você\" is \"you\". Here you need \"meu\" (mine)." } },
+        { "pt": "bom", "feedback": { "en": "\"Bom\" is \"good\"." } }
+      ]
+    }
+  ]
+}

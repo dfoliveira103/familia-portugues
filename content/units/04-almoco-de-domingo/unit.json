@@ -1,0 +1,14 @@
+{
+  "id": "u04",
+  "order": 4,
+  "title": {
+    "pt": "Almoço de domingo",
+    "en": "Sunday lunch"
+  },
+  "description": {
+    "en": "Survive (and enjoy) your first Sunday lunch with {sogra}."
+  },
+  "image": "illo:feijoada",
+  "color": "#f59e0b",
+  "lessons": []
+}

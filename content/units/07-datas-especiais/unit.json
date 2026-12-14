@@ -1,0 +1,14 @@
+{
+  "id": "u07",
+  "order": 7,
+  "title": {
+    "pt": "Datas especiais",
+    "en": "Special days"
+  },
+  "description": {
+    "en": "Birthdays, Christmas, New Year and festa junina."
+  },
+  "image": "illo:cake",
+  "color": "#ef4444",
+  "lessons": []
+}

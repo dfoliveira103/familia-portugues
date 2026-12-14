@@ -1,0 +1,14 @@
+{
+  "id": "u08",
+  "order": 8,
+  "title": {
+    "pt": "Preparando a visita a {cidade_familia}",
+    "en": "Getting ready for {cidade_familia}"
+  },
+  "description": {
+    "en": "Everything for your trip to {cidade_familia}."
+  },
+  "image": "illo:suitcase",
+  "color": "#0d9488",
+  "lessons": []
+}

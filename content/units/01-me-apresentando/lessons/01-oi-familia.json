@@ -1,0 +1,147 @@
+{
+  "id": "u01-l1",
+  "unitId": "u01",
+  "title": { "pt": "Oi, família!", "en": "Hi, family!" },
+  "goal": { "en": "Greet everyone and say who you are: \"Oi, eu sou {aluno_nome}!\"" },
+  "minutes": 4,
+  "xp": 10,
+  "vocab": [
+    { "id": "oi", "pt": "oi", "tr": { "en": "hi" }, "image": "illo:wave" },
+    { "id": "tchau", "pt": "tchau", "tr": { "en": "bye" } },
+    { "id": "bom-dia", "pt": "bom dia", "tr": { "en": "good morning" }, "image": "illo:sun" },
+    { "id": "boa-noite", "pt": "boa noite", "tr": { "en": "good evening / good night" }, "image": "illo:moon" },
+    { "id": "tudo-bem", "pt": "tudo bem?", "tr": { "en": "how's it going?" } },
+    { "id": "eu-sou", "pt": "eu sou", "tr": { "en": "I am" } },
+    { "id": "beijo", "pt": "beijo", "tr": { "en": "kiss" }, "image": "illo:kiss" },
+    { "id": "abraco", "pt": "abraço", "tr": { "en": "hug" }, "image": "illo:hug" }
+  ],
+  "exercises": [
+    {
+      "id": "e1",
+      "type": "match",
+      "vocab": ["oi", "bom-dia", "boa-noite", "beijo", "abraco"],
+      "pairs": [
+        { "pt": "oi", "image": "illo:wave", "tr": { "en": "hi" } },
+        { "pt": "bom dia", "image": "illo:sun", "tr": { "en": "good morning" } },
+        { "pt": "boa noite", "image": "illo:moon", "tr": { "en": "good night" } },
+        { "pt": "beijo", "image": "illo:kiss", "tr": { "en": "kiss" } },
+        { "pt": "abraço", "image": "illo:hug", "tr": { "en": "hug" } }
+      ]
+    },
+    {
+      "id": "e2",
+      "type": "culture_note",
+      "title": { "en": "\"Tudo bem?\" is not really a question" },
+      "body": { "en": "Brazilians greet with \"Oi, tudo bem?\" all the time: at the door, on the phone, in WhatsApp. It works like \"hey, how's it going?\". The expected answer is short and cheerful: \"Tudo bem, e você?\". Save the long answer for {parceiro_nome}!" },
+      "image": "illo:wave",
+      "pt": "Oi, tudo bem? — Tudo bem, e você?"
+    },
+    {
+      "id": "e3",
+      "type": "multiple_choice",
+      "vocab": ["bom-dia"],
+      "pt": "Bom dia!",
+      "image": "illo:sun",
+      "question": { "en": "When do you say this?" },
+      "choices": [
+        { "tr": { "en": "In the morning" }, "correct": true },
+        { "tr": { "en": "Late at night" }, "feedback": { "en": "At night it's \"boa noite\"." } },
+        { "tr": { "en": "When you leave" }, "feedback": { "en": "To say bye, use \"tchau\"." } }
+      ]
+    },
+    {
+      "id": "e4",
+      "type": "listen_choose",
+      "vocab": ["oi", "tudo-bem"],
+      "audio": "Oi, tudo bem?",
+      "choices": [
+        { "pt": "Oi, tudo bem?", "correct": true },
+        { "pt": "Oi, tchau!" },
+        { "pt": "Boa noite, tudo bem?" }
+      ]
+    },
+    {
+      "id": "e5",
+      "type": "build_sentence",
+      "vocab": ["oi", "eu-sou"],
+      "translation": { "en": "Hi, I'm {aluno_nome}." },
+      "answer": "Oi, eu sou {aluno_nome}.",
+      "distractors": ["você", "tchau"]
+    },
+    {
+      "id": "e6",
+      "type": "fill_blank",
+      "vocab": ["eu-sou"],
+      "prompt": { "en": "Tell {sogra} who you are." },
+      "sentence": "Eu sou {aluno_nome}, ___ {parceiro.do} {parceiro_nome}.",
+      "translation": { "en": "I'm {aluno_nome}, {parceiro_nome}'s {aluno_relacao}." },
+      "choices": [
+        { "pt": "{aluno_relacao}", "correct": true },
+        { "pt": "{aluno:irmão|irmã|primo/a}", "feedback": { "en": "That means sibling/cousin. You want your relation to {parceiro_nome}." } },
+        { "pt": "sogra", "feedback": { "en": "Sogra is the mother-in-law, that's {sogra}!" } }
+      ]
+    },
+    {
+      "id": "e7",
+      "type": "multiple_choice",
+      "vocab": ["tudo-bem"],
+      "question": { "en": "{cunhado} says \"Tudo bem?\". What's the most natural answer?" },
+      "choices": [
+        { "pt": "Tudo bem, e você?", "correct": true },
+        { "pt": "Sim.", "feedback": { "en": "Grammatically ok, but it sounds a bit cold. Bounce it back: \"e você?\"" } },
+        { "pt": "Boa noite.", "feedback": { "en": "That's a greeting, not an answer." } }
+      ]
+    },
+    {
+      "id": "e8",
+      "type": "dialogue",
+      "with": "sogra",
+      "vocab": ["oi", "tudo-bem", "beijo", "tchau"],
+      "scene": { "en": "{sogra} calls you for the first time." },
+      "lines": [
+        { "from": "them", "pt": "Oi, {aluno_nome}! Tudo bem?", "tr": { "en": "Hi, {aluno_nome}! How's it going?" } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "Oi, {sogra}! Tudo bem, e você?", "correct": true },
+            { "pt": "Tchau, {sogra}!", "feedback": { "en": "That's goodbye! The call just started." } }
+          ]
+        },
+        { "from": "them", "pt": "Tudo ótimo, {aluno:querido|querida|meu bem}! Um beijo!", "tr": { "en": "All great, dear! A kiss!" } },
+        {
+          "from": "me",
+          "choices": [
+            { "pt": "Beijo, {sogra}! Tchau!", "correct": true },
+            { "pt": "Bom dia, {sogra}!", "feedback": { "en": "She's saying goodbye. Send a kiss back and say \"tchau\"." } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e9",
+      "type": "whatsapp",
+      "chat": "{cunhado}",
+      "vocab": ["oi", "tudo-bem"],
+      "messages": [
+        { "from": "cunhado", "pt": "Oiii {aluno_nome}!! 😄", "time": "19:02" },
+        { "from": "cunhado", "pt": "Tudo bem?", "time": "19:02" }
+      ],
+      "task": {
+        "kind": "reply",
+        "choices": [
+          { "pt": "Oi, {cunhado}! Tudo bem, e você? 😊", "correct": true },
+          { "pt": "Boa noite. Tchau.", "feedback": { "en": "A bit abrupt! He wants to chat." } },
+          { "pt": "Eu sou tudo bem.", "feedback": { "en": "\"Eu sou\" is for who you are. Just say \"Tudo bem!\"" } }
+        ]
+      }
+    },
+    {
+      "id": "e10",
+      "type": "build_sentence",
+      "vocab": ["boa-noite", "beijo"],
+      "translation": { "en": "Good night, {sogra}! A kiss!" },
+      "answer": "Boa noite, {sogra}! Um beijo!",
+      "distractors": ["dia", "abraço"]
+    }
+  ]
+}

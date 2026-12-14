@@ -1,0 +1,14 @@
+{
+  "id": "u06",
+  "order": 6,
+  "title": {
+    "pt": "WhatsApp da família",
+    "en": "The family WhatsApp"
+  },
+  "description": {
+    "en": "kkk, vc, tb: decode the family group chat."
+  },
+  "image": "illo:phone",
+  "color": "#22c55e",
+  "lessons": []
+}

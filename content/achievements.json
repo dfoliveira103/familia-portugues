@@ -1,0 +1,79 @@
+[
+  {
+    "id": "first-lesson",
+    "rule": "first_lesson",
+    "title": {
+      "en": "First \"oi\""
+    },
+    "description": {
+      "en": "Finished your first lesson."
+    },
+    "image": "illo:wave"
+  },
+  {
+    "id": "perfect-lesson",
+    "rule": "perfect_lesson",
+    "title": {
+      "en": "Not a single slip"
+    },
+    "description": {
+      "en": "Finished a lesson with no mistakes."
+    },
+    "image": "illo:heart"
+  },
+  {
+    "id": "unit-u01",
+    "rule": "unit:u01",
+    "title": {
+      "en": "The family has met you!"
+    },
+    "description": {
+      "en": "Finished \"Meeting the family\". {sogra} approves."
+    },
+    "image": "illo:family"
+  },
+  {
+    "id": "streak-3",
+    "rule": "streak:3",
+    "title": {
+      "en": "Three days in a row"
+    },
+    "description": {
+      "en": "Practised 3 days in a row."
+    },
+    "image": "illo:sun"
+  },
+  {
+    "id": "streak-7",
+    "rule": "streak:7",
+    "title": {
+      "en": "A whole week!"
+    },
+    "description": {
+      "en": "Practised 7 days in a row."
+    },
+    "image": "illo:sun"
+  },
+  {
+    "id": "xp-100",
+    "rule": "xp:100",
+    "title": {
+      "en": "100 XP"
+    },
+    "description": {
+      "en": "Earned 100 XP."
+    },
+    "image": "illo:heart"
+  },
+  {
+    "id": "first-review",
+    "rule": "first_review",
+    "title": {
+      "en": "Practice makes perfect"
+    },
+    "description": {
+      "en": "Finished your first review session."
+    },
+    "image": "illo:globe"
+  }
+]
