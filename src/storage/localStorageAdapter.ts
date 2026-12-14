@@ -32,10 +32,18 @@ export class LocalStorageAdapter implements StorageAdapter {
   }
 
   async save(state: AppState): Promise<void> {
-    localStorage.setItem(this.key, JSON.stringify(state))
+    try {
+      localStorage.setItem(this.key, JSON.stringify(state))
+    } catch {
+      // Storage can be unavailable (private mode, sandboxed frames): keep running in memory.
+    }
   }
 
   async clear(): Promise<void> {
-    localStorage.removeItem(this.key)
+    try {
+      localStorage.removeItem(this.key)
+    } catch {
+      // ignore
+    }
   }
 }
